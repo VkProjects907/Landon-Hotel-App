@@ -58,10 +58,10 @@ Start the backend server
 ## Ports
 Frontend port
 ```bash
-Port 4200
+ http://localhost:4200
 ```
 
 Backend port
 ```bash
-Port 8080
+http://localhost:8080
 ```
